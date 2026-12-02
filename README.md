@@ -10,7 +10,7 @@
 - 🚀 Mobile & Frontend Developer  
 - 📱 Skilled in **Flutter**, **React Native**, **React.js**, and **Dart**  
 - ✨ Love building smooth UI, animations, and scalable apps  
-- 🔥 3+ years of experience
+- 🔥 4+ years of experience
 
 ---
 
